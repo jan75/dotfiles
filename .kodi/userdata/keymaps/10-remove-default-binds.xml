@@ -2,13 +2,14 @@
 <keymap>
   <global>
     <keyboard>
-      <r></r>
-      <e></e>
+      <r>noop</r>
+      <e>noop</e>
     </keyboard>
   </global>
   <FullscreenVideo>
     <keyboard>
-      <r></r>
+	<r>noop</r>
+	<z>noop</z>
     </keyboard>
   </FullscreenVideo>
 </keymap>
